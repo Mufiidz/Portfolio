@@ -11,19 +11,27 @@ interface Project {
 
 let newProjects = projects as Project[];
 
-newProjects = newProjects.filter((project) => project.url || project.repository_url);
+newProjects = newProjects.filter(
+  (project) => project.url || project.repository_url
+);
 ---
 
 <Section title="project">
   <div class="lg:w-screen py-32">
-    <div class="lg:px-40 px-20 flex items-center">
+    <div class="lg:px-40 px-20 flex items-center flex-col">
+      <h1
+        class="text-5xl font-semibold p-2 text-center bg-black dark:bg-white dark:text-black text-white"
+      >
+        Projects
+      </h1>
       <div class="w-full">
-        <h1 class="text-5xl font-semibold py-5 text-center">Projects</h1>
         <div class="flex flex-wrap justify-center gap-4 pt-5">
           {
             newProjects.map((project) => (
-              <div class="hover:underline font-medium text-3xl px-3 py-2">
-                <a href={`${project.url ?? project.repository_url}`}>{project.title}</a>
+              <div class="active:bg-black active:text-white dark:active:bg-white dark:active:text-black hover:underline text-center font-medium text-3xl px-3 py-2 hover:bg-black hover:text-white dark:hover:bg-white dark:hover:text-black underline-offset-8">
+                <a href={`${project.url ?? project.repository_url}`}>
+                  {project.title}
+                </a>
               </div>
             ))
           }
