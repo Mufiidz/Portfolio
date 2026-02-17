@@ -34,6 +34,17 @@ const contacts = [
     href: "mailto:pm@mufidz.my.id",
   },
 ];
+
+const currentDate = new Date();
+const locale = "en-US";
+
+const month = new Intl.DateTimeFormat(locale, {
+  month: "long",
+}).format(currentDate);
+
+const year = new Intl.DateTimeFormat(locale, {
+  year: "numeric",
+}).format(currentDate);
 ---
 
 <footer class="py-12 mt-20 border-t border-gray-200 dark:border-gray-800">
@@ -122,7 +133,7 @@ const contacts = [
     <div class="mt-10 flex flex-col items-center">
       <Logo class="h-25 w-auto invert-0 dark:invert selection:bg-transparent" />
       <p class="mt-3 text-sm text-gray-500">
-        Yes, I actually made this • {"MONTH"} 2026
+        Yes, I actually made this • {month} {year}
       </p>
     </div>
   </div>
