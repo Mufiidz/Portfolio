@@ -1,9 +1,41 @@
 ---
 import Logo from "../components/Logo.astro";
 import Section from "../layouts/Section.astro";
+
+const headlines = [
+  "Mobile Developer",
+  "Mobile Flutter Developer",
+  "Mobile Kotlin Developer",
+].join(" | ");
 ---
 
 <Section title="home">
+  <div class="lg:w-screen h-[calc(100vh-64px)] flex">
+    <div class="w-screen items-center flex flex-col justify-center">
+      <p>Hi, I'm</p>
+      <div class="mt-7 flex flex-col">
+        <h1
+          class="font-bold text-center text-5xl sm:text-7xl md:text-8xl lg:text-9xl xl:text-9xl 2xl:text-9xl z-20"
+        >
+          Rifqi
+        </h1>
+        <h1
+          class="font-bold text-center text-5xl sm:text-7xl md:text-8xl lg:text-9xl xl:text-9xl 2xl:text-9xl"
+        >
+          Mufidianto
+        </h1>
+      </div>
+      <div class="mt-5 px-3">
+        <h3 class="text-center sm:text-xs md:text-base lg:text-2xl text-[10px]">
+          Flutter & Kotlin Mobile Developer Based in Indonesia.
+          <!-- {headlines} -->
+        </h3>
+      </div>
+    </div>
+  </div>
+</Section>
+
+<!-- <Section title="home">
   <div class="lg:w-screen h-[calc(100vh-64px)] flex">
     <div class="justify-between px-5 lg:px-40 py-8 flex-col-reverse lg:flex-row items-center flex">
       <div>
@@ -19,10 +51,10 @@ import Section from "../layouts/Section.astro";
             Lihat CV
           </a>
         </div> -->
-      </div>
+<!-- </div>
       <div class="w-full h-full lg:h-min justify-center flex items-center">
         <Logo class="lg:h-1/2 w-1/2" loading="eager" />
       </div>
     </div>
   </div>
-</Section>
+</Section> -->
